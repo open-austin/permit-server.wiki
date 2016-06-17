@@ -11,3 +11,13 @@
 [Agile Government Services](https://www.gov.uk/service-manual/agile-delivery/agile-government-services-introduction)
 
 [CFA- User Centered Design](https://www.codeforamerica.org/resources/employing-best-practices/user-centered-design)
+
+[Resident Survey Guide](https://www.codeforamerica.org/our-work/initiatives/digitalfrontdoor/playbook/user-needs/run-a-resident-survey.html)
+
+[Write a recruitment brief](https://www.gov.uk/service-manual/user-research/write-a-recruitment-brief)
+
+[Gov.UK User Research Manual](https://www.gov.uk/service-manual/user-research)
+
+[User Research for Government Services](https://userresearch.blog.gov.uk/2015/01/21/user-research-for-government-services-8-strategies-that-worked-for-us/)
+
+[Open Austin Project Process](http://www.open-austin.org/projects/process)
