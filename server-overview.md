@@ -42,3 +42,15 @@ Example `/permits/1`
   description: "Based on your answers, you've qualified for a residential express permit, because you are doing a simple con struction project that does not involve any structural members or increase square footage of a structure."
 }
 ```
+
+Data
+---
+
+So the overall app is based on a decision tree. Each node represents a question and the links represent an answer selected.
+
+Each question node contains:
+
+* Text - The question
+* Answers - An object representing the answers
+
+As users select answers, the permit wizard will look up the next question until the permit is found!
