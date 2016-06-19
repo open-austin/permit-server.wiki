@@ -15,7 +15,7 @@ The backend is an express.js server. It exposes the following api:
 Returns json for a question and links to further questions
 
 Example `/questions/1`
-```json
+```js
 {
   text: "What kind of construction permit do you need to submit?",
   answers: {
@@ -34,7 +34,7 @@ Example `/questions/1`
 Returns json for permit information
 
 Example `/permits/1`
-```json
+```js
 {
   pdf: "http://austintexas.gov/sites/default/files/files/Planning/Applications_Forms/Residential_Express_Permit_Application.pdf",
   name: "Residential Express",
