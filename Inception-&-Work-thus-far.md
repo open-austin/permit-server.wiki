@@ -19,3 +19,4 @@ The hard work of the team earned us the "Best Design" recognition at the hackath
 
 # June 25/ Victoria & Venessa
 
+Created what the ["**Alpha**" milestone should include.](https://github.com/open-austin/permit-server/milestones) and started creating and closing issues around it. 
