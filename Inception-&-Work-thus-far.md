@@ -6,7 +6,7 @@ The contributors from the hackathon are as follows:
 * **Michelle Armstrong** | Front-end & content creation | mimi314159@gmail.com
 * **Vanessa MacDougal** | Back-end development | vanessa.macdougal@gmail.com
 * **Cody Gipson** | content creation/curation | cgipson06@yahoo.com
-* **Victoria O'Dell **| user interface & user-experience| victoria.d.odell@Gmail.com
+* **Victoria O'Dell** | user interface & user-experience| victoria.d.odell@Gmail.com
 * **Preston Pham** | Front-end & Back-end development |prestonp08@gmail.com
 * **Athena Petropoulos** | graphic design | athenapetro@yahoo.com
 * **Daniel Lillja** | Back-end development |daniel.lillja@gmail.com
