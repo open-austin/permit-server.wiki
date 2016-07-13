@@ -1,5 +1,6 @@
 ## Expired Permits 
 City Open Data Portal
+
 https://data.austintexas.gov/Permitting/Issued-Construction-Permits/3syk-w9eu
 
 
@@ -8,6 +9,13 @@ https://data.austintexas.gov/Geodata/Combining-and-overlay-zoning-districts/8y67
 
 
 ## Flood Plain Map
-http://www.austintexas.gov/FloodPro/ or here 
+http://www.austintexas.gov/FloodPro/
+
+This map, we believe, is based on the FEMA data set. The instructions to get that data set are here: 
+
+ftp://ftp.ci.austin.tx.us/GIS-Data/Regional/environmental/FEMA%20Flood%20Map%20Database%20Download%20Instructions.txt
+
 
 ## Historical District
+
+??
